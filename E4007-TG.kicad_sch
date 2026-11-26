@@ -1513,7 +1513,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132134-11_Vertical"
 			(at 40.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1593,7 +1593,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Horizontal"
 			(at 167.64 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -1777,7 +1777,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 			(at 267.97 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -1939,7 +1939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 			(at 40.64 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2610,7 +2610,7 @@
 		)
 		(uuid "4cc4f689-c451-4393-83b8-6d7111537b8d")
 		(property "Sheetname" "Output Amplifier"
-			(at 226.187 136.525 0)
+			(at 221.996 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

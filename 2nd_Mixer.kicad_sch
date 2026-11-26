@@ -1958,6 +1958,275 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "E4007-TG:LFTC-850+"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FL"
+				(at 0 10.795 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LFTC-850+"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "E4007:LFTC-850+"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-80+.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "80MHz 50 Ohm Passive Low Pass Filter, FV1206"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Mini-Circuits low pass filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Filter*Mini?Circuits*FV1206*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LFTC-850+_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -3.81 2.54)
+					(mid -1.905 3.5595)
+					(end 0 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.81 -1.27)
+					(mid -1.905 -0.2505)
+					(end 0 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.81 2.54)
+					(mid 1.905 1.5205)
+					(end 0 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.81 -1.27)
+					(mid 1.905 -2.2895)
+					(end 0 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LFTC-850+_1_1"
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "E4007-TG:MGA-565P8"
 			(pin_names
 				(hide yes)
@@ -3046,237 +3315,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Filter:LFCN-80"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FL"
-				(at 0 10.795 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LFCN-80"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-80+.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "80MHz 50 Ohm Passive Low Pass Filter, FV1206"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Mini-Circuits low pass filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Filter*Mini?Circuits*FV1206*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LFCN-80_0_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(arc
-					(start -3.81 2.54)
-					(mid -1.905 3.5595)
-					(end 0 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -3.81 -1.27)
-					(mid -1.905 -0.2505)
-					(end 0 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy 1.27 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 3.81 2.54)
-					(mid 1.905 1.5205)
-					(end 0 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 3.81 -1.27)
-					(mid 1.905 -2.2895)
-					(end 0 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LFCN-80_1_1"
-				(pin passive line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -4045,7 +4083,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 71.12) (xy 170.18 71.12)
+			(xy 177.8 71.12) (xy 170.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4275,7 +4313,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 71.12) (xy 184.15 71.12)
+			(xy 185.42 71.12) (xy 186.69 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5426,7 +5464,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5587,7 +5625,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 104.14 117.1448 0)
 			(hide yes)
 			(show_name no)
@@ -5670,7 +5708,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 129.54 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5928,7 +5966,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 219.71 125.4252 0)
 			(hide yes)
 			(show_name no)
@@ -5978,7 +6016,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 184.15 71.12 90)
+		(at 186.69 71.12 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5990,7 +6028,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cd210d5-48c8-443d-b8ce-334c939979b6")
 		(property "Reference" "#PWR031"
-			(at 190.5 71.12 0)
+			(at 193.04 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,7 +6039,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 187.96 71.12 0)
+			(at 190.5 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6012,7 +6050,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 71.12 0)
+			(at 186.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6023,7 +6061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 71.12 0)
+			(at 186.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6034,7 +6072,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 184.15 71.12 0)
+			(at 186.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +6127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206-1"
 			(at 191.77 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -6173,7 +6211,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 177.8 61.2648 0)
 			(hide yes)
 			(show_name no)
@@ -6222,7 +6260,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Filter:LFCN-80")
+		(lib_id "E4007-TG:LFTC-850+")
 		(at 67.31 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -6234,7 +6272,7 @@
 		(fields_autoplaced yes)
 		(uuid "1571d5cc-7bdb-4f6e-bfbd-9404de49132f")
 		(property "Reference" "FL4"
-			(at 67.31 92.075 0)
+			(at 67.31 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6244,7 +6282,7 @@
 			)
 		)
 		(property "Value" "LFTC-850+"
-			(at 67.31 94.615 0)
+			(at 67.31 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6253,7 +6291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
+		(property "Footprint" "E4007:LFTC-850+"
 			(at 67.31 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6264,7 +6302,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFTC-850+.pdf"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-80+.pdf"
 			(at 67.31 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6275,7 +6313,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "80MHz 50 Ohm Passive Low Pass Filter, FV1206"
 			(at 67.31 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6297,6 +6335,12 @@
 		)
 		(pin "4"
 			(uuid "8cc1523e-31e6-410e-82d8-17f9523ee2aa")
+		)
+		(pin "5"
+			(uuid "3bc2ebca-61b7-4573-bc11-188855749352")
+		)
+		(pin "6"
+			(uuid "9380498c-bfd3-4f5b-8b0f-5a1c0a31df5a")
 		)
 		(instances
 			(project "E4007-TG"
@@ -6473,13 +6517,13 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f9d9d35-1c93-46eb-b1ca-75c42fdc7aad")
 		(property "Reference" "L5"
-			(at 95.25 32.004 90)
+			(at 95.25 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6488,8 +6532,8 @@
 				)
 			)
 		)
-		(property "Value" "MIcrostrip"
-			(at 95.25 34.544 90)
+		(property "Value" "Microstrip"
+			(at 95.25 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6741,7 +6785,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 153.9748 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6902,7 +6946,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 203.2 63.1952 0)
 			(hide yes)
 			(show_name no)
@@ -7142,7 +7186,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
 			(at 147.32 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7303,7 +7347,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 156.21 103.1748 0)
 			(hide yes)
 			(show_name no)
@@ -7626,7 +7670,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7707,7 +7751,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 146.05 103.1748 0)
 			(hide yes)
 			(show_name no)
@@ -7870,7 +7914,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 154.94 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8004,8 +8048,8 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5f379d66-8043-4271-a452-c14e34478929")
 		(property "Reference" "FL2"
@@ -8194,7 +8238,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
 			(at 53.34 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8802,7 +8846,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 143.51 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8882,7 +8926,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.5mm_EP0.7x1.6mm"
+		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.45mm_EP0.64x1.37mm"
 			(at 114.935 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9147,7 +9191,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 73.3552 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9307,7 +9351,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 101.9048 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9547,7 +9591,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
 			(at 72.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9951,7 +9995,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 118.11 37.7952 0)
 			(hide yes)
 			(show_name no)
@@ -10034,7 +10078,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 165.4048 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10195,7 +10239,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 206.502 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -10441,7 +10485,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 85.3948 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -10760,7 +10804,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 141.478 90)
 			(hide yes)
 			(show_name no)
@@ -10970,7 +11014,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 71.12 270)
+		(at 181.61 71.12 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10982,7 +11026,7 @@
 		(fields_autoplaced yes)
 		(uuid "c962f6ac-2710-47d5-920d-1e5febc02880")
 		(property "Reference" "C15"
-			(at 179.07 78.486 90)
+			(at 181.61 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10992,7 +11036,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 179.07 75.946 90)
+			(at 181.61 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11001,8 +11045,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 175.26 70.1548 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 177.8 70.1548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11013,7 +11057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 71.12 0)
+			(at 181.61 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11024,7 +11068,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 71.12 0)
+			(at 181.61 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11242,7 +11286,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 134.62 103.1748 0)
 			(hide yes)
 			(show_name no)
@@ -11404,7 +11448,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 117.1448 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11486,7 +11530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206-1"
 			(at 115.57 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -11651,7 +11695,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 142.5448 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11810,7 +11854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "Package_SO:HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.2mm"
 			(at 238.76 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11909,7 +11953,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 97.79 103.1748 0)
 			(hide yes)
 			(show_name no)
@@ -12072,7 +12116,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 67.818 57.15 90)
 			(hide yes)
 			(show_name no)

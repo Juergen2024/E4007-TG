@@ -1,0 +1,181 @@
+(footprint "9135-0389"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "bandpass  784MHz")
+	(tags "suppressor filter cap")
+	(property "Reference" "REF**"
+		(at -4.318 -3.302 0)
+		(layer "F.SilkS")
+		(uuid "28f8d3ae-18f7-4eb4-82dd-5b4ab0a9c5c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "9135-0389"
+		(at -0.127 10.033 0)
+		(layer "F.Fab")
+		(uuid "48d0c6f9-3777-43ae-8be8-2ed82ea6282a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 10 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a919e29-7aa8-4717-802c-8443f5addd17")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39af4e94-0a74-4016-8733-6c34e25a593a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -18.796 -8.255)
+		(end 18.796 8.255)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1e6a4488-9aea-4130-b1ea-b50cd03b7580")
+	)
+	(fp_rect
+		(start -18.542 -8.001)
+		(end 18.415 8.001)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f9dbe142-2f6b-4333-8d44-a6901ecf1631")
+	)
+	(fp_rect
+		(start -18.288 -7.874)
+		(end 18.161 7.747)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "945d8964-685d-4054-8967-c9f276f01372")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.254 -10.16 180)
+		(layer "F.Fab")
+		(uuid "2bbed81f-42ed-4b61-a2cc-6827ac530543")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -15.367 -5.842)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "29f15e90-1dbb-4331-8593-c6b1eb6dffd8")
+	)
+	(pad "" np_thru_hole circle
+		(at -15.367 5.715)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "68e6f29c-f5ff-4093-bfa5-cab4d66214be")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -5.842)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9aa88e89-d6f1-4d5e-930f-05c98fc2550f")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 5.715)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "962a8efa-4ffb-4990-92dd-4c44137932b1")
+	)
+	(pad "" np_thru_hole circle
+		(at 15.621 -5.842)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "689292cb-2c92-4793-9ddb-6d622675d7f2")
+	)
+	(pad "" np_thru_hole circle
+		(at 15.621 5.715)
+		(size 2.54 2.54)
+		(drill 3.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "01a7b77c-08cb-4b58-a8ca-beb58fc343ff")
+	)
+	(pad "1" thru_hole circle
+		(at -16.51 0 180)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "ca2dec71-90fa-485a-885f-9f25915920cf")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0 180)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "895e8cb5-a112-4af9-8b4d-24d330bda45f")
+	)
+	(pad "3" thru_hole circle
+		(at 16.383 0 180)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb48616b-e4f0-4df5-bc45-e82d1059e0b2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Filter.3dshapes/Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
