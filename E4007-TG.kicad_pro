@@ -656,7 +656,7 @@
         "uuid": "f499144f-a949-4f51-b99b-d320b3c0ae28"
       }
     ],
-    "used_designators": "#FLG8-10,#PWR92,#PWR109,#PWR169-176,C75-82,L24,R78,U17",
+    "used_designators": "#FLG8-10,#PWR92,#PWR109,#PWR169-178,C75-85,L24-28,R78,U17",
     "variants": []
   },
   "sheets": [
