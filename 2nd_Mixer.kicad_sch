@@ -8313,7 +8313,6 @@
 	(symbol
 		(lib_id "RF:PAT1220-C-10DB")
 		(at 215.9 39.37 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8321,7 +8320,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6d8149ac-81cc-45a3-92ed-abf96a3f3038")
 		(property "Reference" "U10"
 			(at 215.9 29.845 0)
@@ -8355,7 +8353,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.susumu.co.jp/common/pdf/n_catalog_partition16_en.pdf"
-			(at 222.25 33.02 0)
+			(at 209.55 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9078,6 +9076,7 @@
 	(symbol
 		(lib_id "RF:PAT1220-C-10DB")
 		(at 52.07 39.37 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9085,7 +9084,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8eb90db6-fbef-4025-ae59-1925397a72eb")
 		(property "Reference" "U13"
 			(at 52.07 29.845 0)
@@ -9119,7 +9117,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.susumu.co.jp/common/pdf/n_catalog_partition16_en.pdf"
-			(at 45.72 33.02 0)
+			(at 58.42 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
